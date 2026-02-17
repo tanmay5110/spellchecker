@@ -1,0 +1,6 @@
+# Temporary workspace artifacts
+/tmpclaude-*
+
+# Python cache
+__pycache__/
+*.pyc
